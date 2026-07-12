@@ -1,0 +1,28 @@
+body {
+  background: rgb(0, 255, 251);
+}
+
+.center p {
+  color: peachpuff;
+}
+
+.center {
+  background-color: orange;
+  border: 2px solid olivedrab;
+  color: red;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 20px;
+}
+
+.options {
+  background-color: yellow;
+}
+
+.top {
+  background-color: violet;
+  border: 2px solid olivedrab;
+  color: red;
+  border-radius: 5px;
+  cursor: pointer;
+}/*# sourceMappingURL=style.css.map */

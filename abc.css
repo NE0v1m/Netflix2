@@ -1,0 +1,14 @@
+.button {
+background-color: cyan;
+color:red;
+display:inline-block;
+padding:10px 20px;
+font-size:14px;
+border-radius:7px;
+}
+.button:hover{
+background-color:darkcyan;
+}
+.b1{
+  font-size:20px;  
+}

@@ -1,0 +1,14 @@
+$size:40px;
+$color:red;
+$bg:white;
+$bg2:black;
+.button{
+    width:$size;
+    color:$color;
+    background-color:$bg;
+    text-decoration:none;
+}
+.b2{
+    background-color:$bg2;
+    color:$bg;
+}

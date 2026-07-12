@@ -1,0 +1,28 @@
+$primary:red;
+$secondary:rgb(0, 255, 251);
+$bg:grey;
+$bg2:yellow;
+//background:$primary//
+body{
+    background:$secondary
+}
+.center p{
+    color:peachpuff
+}
+@mixin cont ($clr){
+    background-color:$clr;
+    border:2px solid olivedrab;
+    color:$primary;
+    border-radius:5px;
+    cursor:pointer;
+}
+.center{
+@include cont (orange);
+padding:20px;
+}
+.options{
+    background-color:$bg2;
+}
+.top{
+    @include cont (violet);
+}
